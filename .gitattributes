@@ -1,0 +1,12 @@
+* text=auto
+
+# Line endings required
+*.cmd text eol=crlf
+*.sh text eol=lf
+
+# Language diffs
+*.md diff=markdown
+*.cs diff=csharp
+
+# Known formats
+*.svg text

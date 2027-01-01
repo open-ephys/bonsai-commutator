@@ -25,7 +25,7 @@ namespace OpenEphys.Commutator
         [Category(Definitions.ConfigurationCategory)]
         [TypeConverter(typeof(PortNameConverter))]
         [Description("The name of the serial port.")]
-        public string PortName { get; set; }
+        public string? PortName { get; set; }
 
         /// <summary>
         /// Gets or sets the commutator enable state.

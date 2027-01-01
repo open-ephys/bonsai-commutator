@@ -1,0 +1,10 @@
+<Project>
+  <PropertyGroup>
+    <PackageTags>Bonsai Rx</PackageTags>
+    <PackageProjectUrl>https://open-ephys.github.io/commutator-docs/</PackageProjectUrl>
+    <PackageReadmeSourcePath>$(RepositoryRootPath)/README.md</PackageReadmeSourcePath>
+
+    <Authors>Open Ephys</Authors>
+    <Copyright>Copyright © Open Ephys and Contributors</Copyright>
+  </PropertyGroup>
+</Project>
