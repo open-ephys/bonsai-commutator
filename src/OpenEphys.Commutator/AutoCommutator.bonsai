@@ -10,17 +10,24 @@
         <Name>Source1</Name>
       </Expression>
       <Expression xsi:type="Combinator">
-        <Combinator xsi:type="rx:SampleInterval">
-          <rx:Interval>PT0.1S</rx:Interval>
-        </Combinator>
-      </Expression>
-      <Expression xsi:type="Combinator">
         <Combinator xsi:type="commutator:QuaternionToTwist">
-          <commutator:RotationAxis>
+          <commutator:HeadstageAxis>
             <commutator:X>0</commutator:X>
             <commutator:Y>0</commutator:Y>
             <commutator:Z>1</commutator:Z>
-          </commutator:RotationAxis>
+          </commutator:HeadstageAxis>
+          <commutator:CommutatorAxis>
+            <commutator:X>0</commutator:X>
+            <commutator:Y>0</commutator:Y>
+            <commutator:Z>1</commutator:Z>
+          </commutator:CommutatorAxis>
+          <commutator:FallbackThreshold>-0.9</commutator:FallbackThreshold>
+          <commutator:Output>Total</commutator:Output>
+        </Combinator>
+      </Expression>
+      <Expression xsi:type="Combinator">
+        <Combinator xsi:type="rx:SampleInterval">
+          <rx:Interval>PT0.1S</rx:Interval>
         </Combinator>
       </Expression>
       <Expression xsi:type="ExternalizedMapping">
@@ -32,6 +39,7 @@
         <Combinator xsi:type="commutator:SerialCommutator">
           <commutator:Enable>true</commutator:Enable>
           <commutator:EnableLed>true</commutator:EnableLed>
+          <commutator:MotionMode>Absolute</commutator:MotionMode>
         </Combinator>
       </Expression>
       <Expression xsi:type="WorkflowOutput" />
