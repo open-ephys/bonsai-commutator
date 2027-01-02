@@ -16,4 +16,8 @@
     <PackageReference Include="Bonsai.System" Version="2.8.1" />
   </ItemGroup>
 
+  <ItemGroup>
+    <InternalsVisibleTo Include="OpenEphys.Commutator.Tests" />
+  </ItemGroup>
+
 </Project>
